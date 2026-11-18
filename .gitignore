@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+test_face.jpg
+test_no_face.jpg
+test_small_face.jpg
+test_multiple_faces.jpg
+test_low_light.jpg
+face_crop_output.jpg
