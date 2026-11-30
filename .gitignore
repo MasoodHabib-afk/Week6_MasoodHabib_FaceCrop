@@ -7,3 +7,12 @@ test_small_face.jpg
 test_multiple_faces.jpg
 test_low_light.jpg
 face_crop_output.jpg
+
+batch_test/
+batch_output/
+
+batch_test_*/
+batch_output_*/
+
+batch_test_*/
+batch_output_*/

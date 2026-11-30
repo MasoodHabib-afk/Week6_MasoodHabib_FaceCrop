@@ -1,0 +1,67 @@
+{
+    "batch_id": "6d04750f-68a5-4c30-a101-0bfae475ac4b",
+    "submitter": "Masood Habib",
+    "window_start": "2026-11-29T20:23:00-08:00",
+    "frames": [
+        {
+            "file": "frame_01.jpg",
+            "timestamp": "2026-11-29T20:23:00-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_02.jpg",
+            "timestamp": "2026-11-29T20:23:01-08:00",
+            "face_detected": false,
+            "status": "hold"
+        },
+        {
+            "file": "frame_03.jpg",
+            "timestamp": "2026-11-29T20:23:02-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_04.jpg",
+            "timestamp": "2026-11-29T20:23:03-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_05.jpg",
+            "timestamp": "2026-11-29T20:23:04-08:00",
+            "face_detected": false,
+            "status": "hold"
+        },
+        {
+            "file": "frame_06.jpg",
+            "timestamp": "2026-11-29T20:23:05-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_07.jpg",
+            "timestamp": "2026-11-29T20:23:06-08:00",
+            "face_detected": false,
+            "status": "hold"
+        },
+        {
+            "file": "frame_08.jpg",
+            "timestamp": "2026-11-29T20:23:07-08:00",
+            "face_detected": false,
+            "status": "hold"
+        },
+        {
+            "file": "frame_09.jpg",
+            "timestamp": "2026-11-29T20:23:08-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_10.jpg",
+            "timestamp": "2026-11-29T20:23:09-08:00",
+            "face_detected": true,
+            "status": "success"
+        }
+    ]
+}
