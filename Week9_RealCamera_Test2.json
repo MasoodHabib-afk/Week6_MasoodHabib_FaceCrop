@@ -1,0 +1,67 @@
+{
+    "batch_id": "5886b74f-e279-4a63-8f1a-16470b963e12",
+    "submitter": "Masood Habib",
+    "window_start": "2026-12-06T22:44:33.136262-08:00",
+    "frames": [
+        {
+            "file": "frame_01.jpg",
+            "timestamp": "2026-12-06T22:44:33.169425-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_02.jpg",
+            "timestamp": "2026-12-06T22:44:34.166020-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_03.jpg",
+            "timestamp": "2026-12-06T22:44:35.165476-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_04.jpg",
+            "timestamp": "2026-12-06T22:44:36.163355-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_05.jpg",
+            "timestamp": "2026-12-06T22:44:37.166838-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_06.jpg",
+            "timestamp": "2026-12-06T22:44:38.167261-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_07.jpg",
+            "timestamp": "2026-12-06T22:44:39.150378-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_08.jpg",
+            "timestamp": "2026-12-06T22:44:40.166772-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_09.jpg",
+            "timestamp": "2026-12-06T22:44:41.168368-08:00",
+            "face_detected": true,
+            "status": "success"
+        },
+        {
+            "file": "frame_10.jpg",
+            "timestamp": "2026-12-06T22:44:42.165844-08:00",
+            "face_detected": true,
+            "status": "success"
+        }
+    ]
+}
